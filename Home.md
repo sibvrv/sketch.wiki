@@ -4,6 +4,8 @@ Feel free to edit and contribute!
 
 ## Wiki Pages
 
-## Code
+## Screenshot
+
+[[/screens/editor_preview.png]]
 
 ### Third party repos
